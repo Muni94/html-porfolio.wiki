@@ -7,4 +7,4 @@ We will be building capstone projects.
 Happy learning :)
 
 Thanks.
-Munikumr Dama
+Munikumar Dama
